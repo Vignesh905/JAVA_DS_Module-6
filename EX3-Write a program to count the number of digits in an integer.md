@@ -14,7 +14,7 @@ To write a Java program to count the number of digits in an integer.
 
 ## Program:
 
-
+```
 import java.util.Scanner;
 
 public class CountDigits {
@@ -38,7 +38,7 @@ public class CountDigits {
         sc.close();
     }
 }
-
+```
 
 ## Output:
 <img width="543" height="180" alt="image" src="https://github.com/user-attachments/assets/2e4cd75f-cb9c-461e-a79c-e7dec98ff288" />
